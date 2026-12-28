@@ -1,9 +1,9 @@
 > [!IMPORTANT]
-> **DOWNLOAD & DISCUSSION**
+> **[Download The Force Unleashed II VR R154](https://github.com/Monsterdeadwood/TFU2VR/releases/download/tfu2-openxr-r154/TFU2_OPENXR_R154_PHYSICS.zip)** · [Release notes](https://github.com/Monsterdeadwood/TFU2VR/releases/tag/tfu2-openxr-r154)
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Force Unleashed II thread](https://discord.com/channels/747967102895390741/1569880803389874196)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> R154 updates Force Grip and physics timing. Try lifting troopers or moving a crate on Kamino and share feedback in the thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Star Wars: The Force Unleashed II VR" width="500">
@@ -40,7 +40,7 @@ Step onto a crate, lift it with the Force and ride it through the air.
 ## Installation
 
 1. Install **The Force Unleashed II** from GOG.
-2. **Put the mod archive next to `SWTFU2.exe`.** Extract the whole archive there and keep the mod folder intact.
+2. Extract the entire ZIP to a new folder. Keep previous mod versions separate.
 3. Connect your PC VR headset, select your OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder. If the launcher needs the game path, set `game_directory` in `app/settings.json`.
 
 <a name="screenshots"></a>
